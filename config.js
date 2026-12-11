@@ -7,7 +7,7 @@ window.CONFIG = {
     "music": "https://suitable-chocolate-xgvitotz.edgeone.dev/"
   },
   "cover": {
-    "eyebrow": "Ngunduh Mantu Selvia & Iqbal"
+    "eyebrow": "Ngunduh Mantu"
   },
   "groom": {
     "name": "IQBAL HANDOKO S.PSI",
