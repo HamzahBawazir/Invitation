@@ -7,7 +7,7 @@ window.CONFIG = {
     "music": "https://suitable-chocolate-xgvitotz.edgeone.dev/"
   },
   "cover": {
-    "eyebrow": "The Wedding Of Selvia & Iqbal"
+    "eyebrow": "Ngunduh Mantu Selvia & Iqbal"
   },
   "groom": {
     "name": "IQBAL HANDOKO S.PSI",
@@ -20,7 +20,7 @@ window.CONFIG = {
   },
   "bride": {
     "name": "SELVIA WATI ",
-    "nick": "Selvia",
+    "nick": "Via",
     "order": "Kedua",
     "father": "Bapak AHMAD ",
     "mother": "Ibu  SUMIATI ",
@@ -28,12 +28,12 @@ window.CONFIG = {
     "photo": "https://actual-maroon-lfsyqj7e.edgeone.dev/WhatsApp%20Image%202026-12-11%20at%2022.49.48.jpeg"
   },
   "akad": {
-    "title": "",
-    "date": "2026-12-13T08:00",
-    "time": "",
-    "place": "",
-    "address": "",
-    "maps": ""
+    "title": "Akad Nikah & Resepsi",
+    "date": "2026-12-06T08:00",
+    "time": "08 : 00 - 20 : 00",
+    "place": "Kediaman Mempelai Wanita",
+    "address": "Dusun Pondok Merindu Desa Suka Mulia Kec. Secanggang",
+    "maps": "https://maps.app.goo.gl/Z687MX3kuGV9NyJt7"
   },
   "resepsi": {
     "title": "Ngunduh Mantu ",
